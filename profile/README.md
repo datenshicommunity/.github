@@ -4,23 +4,13 @@
 
 # Datenshi
 
-Datenshi is an osu! private server from Indonesia, run by and for its community since 2020. It has separate leaderboards for vanilla, Relax and ScoreV2, a pp system we tune together with players, clans, and replays rendered to video.
+Datenshi is an osu! private server from Indonesia, run by and for its community since 2020.
+
+You play with the regular osu! client in all four modes: osu!, osu!taiko, osu!catch and osu!mania. Vanilla, Relax and ScoreV2 each have their own leaderboards, so a Relax score never competes with a regular one.
+
+Our pp comes from senku, an open-source calculator we wrote and check against the official one, and players have a say in how it is tuned. Beyond the leaderboards there are clans to join, and replays that can be rendered to video.
 
 ## Play
 
-- [osu.datenshi.pw](https://osu.datenshi.pw): register, leaderboards and profiles
-- [datenshi.pw](https://datenshi.pw): how to connect, news and events
-- [Docs](https://docs.datenshi.pw): guides for players
-
-## Open source
-
-- [senku](https://github.com/datenshicommunity/senku): a pure-Python osu! difficulty and pp calculator, checked against the official one
-- [senku-cli](https://github.com/datenshicommunity/senku-cli): calculate the pp of your own plays from the command line
-- [portal](https://github.com/datenshicommunity/portal): the source of datenshi.pw
-
-## Community
-
-- [Discord](https://datenshi.pw/discord)
-- [Facebook](https://datenshi.pw/facebook)
-- [YouTube](https://datenshi.pw/youtube)
-- [LinkedIn](https://www.linkedin.com/company/datenshi-games-id/)
+- [osu.datenshi.pw](https://osu.datenshi.pw)
+- [datenshi.pw/discord](https://datenshi.pw/discord)
