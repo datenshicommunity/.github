@@ -16,3 +16,7 @@ If you're looking for a game server that puts players first, look no further tha
 
 - [osu.datenshi.pw](https://osu.datenshi.pw)
 - [datenshi.pw/discord](https://datenshi.pw/discord)
+
+# Our sponsor
+
+- [Xyrus10 Hosting](https://vps.xyrus10.dev)
