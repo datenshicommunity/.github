@@ -4,7 +4,7 @@
 
 # About us
 
-Datenshi Games Indonesia is a leading provider of game server hosting, with over 3,000 registered players and growing. Our platform currently offers two games, and we plan to add more in the future.
+Datenshi Games Indonesia is a leading provider of game server hosting, with over 3,000 registered players and growing. Over the years we have also run Minecraft and Ragnarok Online servers, both of which have since shut down. Today our osu! private server carries on, and we plan to add more games in the future.
 
 As a company, we are dedicated to delivering high-quality, reliable gaming experiences. We believe gaming is more than a hobby: it is a community that brings people together and lets them connect in meaningful ways. Our goal is to provide a platform that fosters this sense of community and connects players from all over the world.
 
