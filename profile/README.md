@@ -1,19 +1,26 @@
-<h1 align="center"><a href="http://datenshi.pw"><img src="https://raw.githubusercontent.com/osu-datenshi/assets/master/logo.png"></h1>
+<p align="center">
+  <a href="https://datenshi.pw"><img src="https://raw.githubusercontent.com/datenshicommunity/assets/master/logo.png" alt="Datenshi" width="160"></a>
+</p>
 
-# About us
+# Datenshi
 
-Datenshi Games Indonesia is a leading provider of gaming server hosting services, with over 2000 registered users and growing. Our platform currently offers two exciting games, with plans to expand our offerings in the future.
+Datenshi is an osu! private server from Indonesia, run by and for its community since 2020. It has separate leaderboards for vanilla, Relax and ScoreV2, a pp system we tune together with players, clans, and replays rendered to video.
 
-As a company, we are dedicated to delivering high-quality, reliable gaming experiences to our users. We believe that gaming is more than just a hobby; it's a community that brings people together and allows them to connect in meaningful ways. Our goal is to provide a platform that fosters this sense of community and enables gamers to connect with each other from all over the world.
+## Play
 
-At Datenshi Games Indonesia, we pride ourselves on our commitment to excellence and our passion for gaming. We are constantly innovating and improving our services to ensure that our users have the best possible experience on our platform.
+- [osu.datenshi.pw](https://osu.datenshi.pw): register, leaderboards and profiles
+- [datenshi.pw](https://datenshi.pw): how to connect, news and events
+- [Docs](https://docs.datenshi.pw): guides for players
 
-If you're looking for a gaming server provider that puts your needs first, look no further than Datenshi Games Indonesia. Join our community today and experience the thrill of gaming like never before.
+## Open source
 
-# Links
+- [senku](https://github.com/datenshicommunity/senku): a pure-Python osu! difficulty and pp calculator, checked against the official one
+- [senku-cli](https://github.com/datenshicommunity/senku-cli): calculate the pp of your own plays from the command line
+- [portal](https://github.com/datenshicommunity/portal): the source of datenshi.pw
 
-- [GitLab](https://gitlab.com/osudatenshi)
-- [Portal](https://datenshi.pw)
-- [osu!](https://osu.datenshi.pw)
-- [Minecraft](https://mc.datenshi.pw)
+## Community
+
+- [Discord](https://datenshi.pw/discord)
+- [Facebook](https://datenshi.pw/facebook)
+- [YouTube](https://datenshi.pw/youtube)
 - [LinkedIn](https://www.linkedin.com/company/datenshi-games-id/)
